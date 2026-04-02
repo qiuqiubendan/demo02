@@ -1,0 +1,60 @@
+<view class="page-shell">
+  <!-- <view class="hero-card hero-card--home">
+    <text class="hero-kicker">SHOP</text>
+    <text class="hero-title">{{category.name}}</text>
+    <text class="hero-subtitle">{{category.summary}}</text>
+  </view> -->
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{pageTitle}}</text>
+    <text class="detail-text">{{category.recommendation}}</text>
+    <view class="detail-chip-row">
+      <text class="detail-chip">{{category.tag}}</text>
+      <text class="detail-chip">{{category.status}}</text>
+      <text class="detail-chip">{{category.focus}}</text>
+    </view>
+  </view> -->
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{highlightsTitle}}</text>
+    <text class="detail-text">{{category.summary}}</text>
+  </view> -->
+
+  <view class="section-head">
+    <view class="section-title">{{listTitle}}</view>
+    <text class="section-caption">{{category.name}}</text>
+  </view>
+  <view class="shop-list shop-list--grid">
+    <view class="shop-card shop-card--compact" wx:for="{{stores}}" wx:key="id" data-id="{{item.id}}" bindtap="onStoreTap">
+      <view class="shop-card-top">
+        <text class="shop-badge">{{item.tag}}</text>
+        <text class="shop-status">{{item.status}}</text>
+      </view>
+      <text class="shop-name">{{item.name}}</text>
+      <text class="shop-summary">{{item.summary}}</text>
+      <view class="shop-meta">
+        <text>{{item.area}}</text>
+        <text class="shop-link">{{item.linkText}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-head">
+    <view class="section-title">{{allStoresTitle}}</view>
+    <text class="section-caption">ALL</text>
+  </view>
+  <view class="shop-list shop-list--grid">
+    <view class="shop-card shop-card--compact" wx:for="{{allStores}}" wx:key="id" data-id="{{item.id}}" bindtap="onStoreTap">
+      <view class="shop-card-top">
+        <text class="shop-badge">{{item.tag}}</text>
+        <text class="shop-status">{{item.status}}</text>
+      </view>
+      <text class="shop-name">{{item.name}}</text>
+      <text class="shop-summary">{{item.summary}}</text>
+      <view class="shop-meta">
+        <text>{{item.area}}</text>
+        <text class="shop-link">{{item.linkText}}</text>
+      </view>
+    </view>
+  </view>
+</view>

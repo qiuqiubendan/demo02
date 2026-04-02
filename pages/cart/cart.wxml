@@ -1,0 +1,12 @@
+<view class="page-shell">
+  <view class="hero-card hero-card--cart">
+    <text class="hero-kicker">CART</text>
+    <text class="hero-title">{{heroTitle}}</text>
+    <text class="hero-subtitle">{{heroSubtitle}}</text>
+  </view>
+
+  <view class="empty-card">
+    <text class="empty-title">{{emptyTitle}}</text>
+    <text class="empty-text">{{emptyText}}</text>
+  </view>
+</view>

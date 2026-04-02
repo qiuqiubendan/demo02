@@ -1,0 +1,18 @@
+<view class="page-shell">
+  <view class="hero-card hero-card--store">
+    <text class="hero-kicker">STORE</text>
+    <text class="hero-title">{{heroTitle}}</text>
+    <text class="hero-subtitle">{{heroSubtitle}}</text>
+  </view>
+
+  <view class="section-title">{{sectionTitle}}</view>
+  <view class="feature-grid">
+    <view class="feature-card" wx:for="{{steps}}" wx:key="title">
+      <text class="feature-kicker">{{item.tag}}</text>
+      <text class="feature-title">{{item.title}}</text>
+      <text class="feature-text">{{item.desc}}</text>
+    </view>
+  </view>
+
+  <view class="page-note">{{pageNote}}</view>
+</view>

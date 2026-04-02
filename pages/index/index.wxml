@@ -1,0 +1,55 @@
+<view class="page-shell">
+  <!-- <view class="hero-card hero-card--home">
+    <text class="hero-kicker">HOME</text>
+    <text class="hero-title">{{heroTitle}}</text>
+    <text class="hero-subtitle">{{heroSubtitle}}</text>
+  </view> -->
+
+  <view class="digital-human-wrap">
+    <canvas id="img" type="2d" class="texture-loader-canvas"></canvas>
+    <view class="digital-human-bubble {{welcomeBubbleClass}}">
+      <text class="digital-human-bubble-text">{{welcomeText}}</text>
+      <view class="digital-human-bubble-tail"></view>
+    </view>
+    <view class="digital-human-stage">
+      <canvas
+        wx:if="{{!digitalHumanError}}"
+        id="myCanvas"
+        type="webgl"
+        class="digital-human-canvas"
+      ></canvas>
+      <view wx:else class="digital-human-fallback">
+        <text class="digital-human-fallback-title">数字人暂时没有加载成功</text>
+        <text class="digital-human-fallback-text">
+          模型位已经替换到首页展示区域，稍后可以继续检查资源加载或小程序网络设置。
+        </text>
+      </view>
+
+      <view class="digital-human-status">
+        <view class="digital-human-status-dot {{digitalHumanError ? 'digital-human-status-dot--error' : ''}}"></view>
+        <text class="digital-human-status-text">{{digitalHumanStatusText}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="section-head">
+    <view class="section-title">{{storeSectionTitle}}</view>
+    <text class="section-caption">{{storeSectionCaption}}</text>
+  </view>
+  <view class="shop-list category-grid">
+    <view class="shop-card category-card" wx:for="{{categories}}" wx:key="id" data-id="{{item.id}}" bindtap="onCategoryTap">
+      <text class="category-card-name">{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- <view class="section-title">{{sectionTitle}}</view> -->
+  <!-- <view class="feature-grid">
+    <view class="feature-card" wx:for="{{quickLinks}}" wx:key="title">
+      <text class="feature-kicker">{{item.tag}}</text>
+      <text class="feature-title">{{item.title}}</text>
+      <text class="feature-text">{{item.desc}}</text>
+    </view>
+  </view> -->
+
+  <!-- <view class="page-note">{{pageNote}}</view> -->
+</view>

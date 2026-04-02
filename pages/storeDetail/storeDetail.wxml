@@ -1,0 +1,51 @@
+<view class="page-shell">
+  <view class="hero-card hero-card--home">
+    <!-- <text class="hero-kicker">STORE</text> -->
+    <text class="hero-title">{{store.name}}（主图）</text>
+    <!-- <text class="hero-subtitle">{{store.summary}}</text> -->
+  </view>
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{pageTitle}}</text>
+    <text class="detail-text">{{store.recommendation}}</text>
+    <view class="detail-chip-row">
+      <text class="detail-chip">{{store.tag}}</text>
+      <text class="detail-chip">{{store.status}}</text>
+      <text class="detail-chip">{{store.area}}</text>
+    </view>
+  </view> -->
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{highlightsTitle}}</text>
+    <view class="detail-chip-row">
+      <text class="detail-chip" wx:for="{{store.highlights}}" wx:key="*this">{{item}}</text>
+    </view>
+  </view> -->
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{noticeTitle}}</text>
+    <text class="detail-text">{{store.notice}}</text>
+  </view> -->
+
+  <view class="section-head">
+    <view class="section-title">{{productListTitle}}</view>
+    <text class="section-caption">{{productListCaption}}</text>
+  </view>
+  <view class="product-list product-list--grid">
+    <view class="product-card product-card--compact" wx:for="{{products}}" wx:key="id" data-id="{{item.id}}" bindtap="onProductTap">
+      <view class="product-row">
+        <text class="product-name">{{item.name}}</text>
+        <text class="product-price">{{item.price}}</text>
+      </view>
+      <text class="product-tag">{{item.tag}}</text>
+      <text class="product-summary">{{item.summary}}</text>
+      <view class="detail-chip-row">
+        <text class="detail-chip" wx:for="{{item.specs}}" wx:key="*this">{{item}}</text>
+      </view>
+      <view class="product-footer">
+        <text>{{item.highlights[0]}}</text>
+        <text class="product-link">{{productLinkText}}</text>
+      </view>
+    </view>
+  </view>
+</view>

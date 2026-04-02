@@ -1,0 +1,31 @@
+<view class="page-shell">
+  <view class="hero-card hero-card--store">
+    <!-- <text class="hero-kicker">PRODUCT</text> -->
+    <text class="hero-title">{{product.name}}（商品详情）</text>
+    <!-- <text class="hero-subtitle">{{product.summary}}</text> -->
+  </view>
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{pageTitle}}</text>
+    <view class="product-row">
+      <text class="product-tag">{{product.tag}}</text>
+      <text class="product-price">{{product.price}}</text>
+    </view>
+    <text class="detail-text">{{product.summary}}</text>
+  </view> -->
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{specsTitle}}</text>
+    <view class="detail-chip-row">
+      <text class="detail-chip" wx:for="{{product.specs}}" wx:key="*this">{{item}}</text>
+    </view>
+  </view> -->
+
+  <!-- <view class="detail-card">
+    <text class="detail-label">{{highlightsTitle}}</text>
+    <view class="detail-chip-row">
+      <text class="detail-chip" wx:for="{{product.highlights}}" wx:key="*this">{{item}}</text>
+    </view>
+    <view class="action-button">{{buttonText}}</view>
+  </view> -->
+</view>
